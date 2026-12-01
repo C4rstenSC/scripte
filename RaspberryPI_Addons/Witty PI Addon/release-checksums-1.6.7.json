@@ -1,0 +1,15 @@
+{
+  "version": "1.6.7",
+  "buildRevision": "20261202.1607.1",
+  "files": {
+    "RaspberryPI_Addons/Witty PI Addon/witty_addon.zip.enc": "c2ac27fe3fc0207a6d29b79fc87e3fa547a132d24164bc59b965e447553b1fae"
+  },
+  "decryptedZipSha256": "20c0a4c48d106009ade0fc5b409215e3a5bade891115fe4132526e34512d2307",
+  "physicalHardwareTest": false,
+  "tests": {
+    "backend": 8,
+    "bashSyntax": true,
+    "pythonSyntax": true,
+    "javaScriptSyntax": true
+  }
+}

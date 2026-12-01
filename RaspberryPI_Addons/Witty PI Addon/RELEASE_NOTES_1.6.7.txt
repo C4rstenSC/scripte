@@ -1,0 +1,7 @@
+Version 1.6.7 – Build 20261202.1607.1
+- Homepage / Weitere Einstellungen: „Alle Skripte Löschen“ mit Bestätigung. Löscht Benutzerskripte, prüft den Witty-Bestand erneut und bereinigt lokale verwaiste Kopien und Metadaten.
+- Interne Dateien schedule, schedule.wpi sowie ACT-/SKD-Dateien und Reset-Sicherungen bleiben erhalten. Ein bereits aktiver interner Zeitplan wird nicht deaktiviert.
+- Die Skriptliste stammt ausschließlich aus einer erfolgreich gelesenen Witty-Dateiliste. Alte SD-Backups und manuelles Löschen erzeugen keine Geistereinträge mehr. Auch keine vorhandenen Benutzerskripte ist ein gültiger Zustand.
+- Bereits fehlende Skripte lassen sich ohne Fehler aus dem Bestand bereinigen. Exakte Dateinamen und eine Prüfung nach dem Löschen verhindern falsche Erfolgsmeldungen und Verwechslungen ähnlicher Namen.
+- Bei Lesefehlern keine automatische lokale Bereinigung. Deutsch und australisches Englisch; längeres Zeitlimit für das Sammellöschen.
+Prüfung: 8 ausführbare Backendtests mit simuliertem Witty-Datenträger; Bash-, Python- und JavaScript-Syntaxprüfung. Kein physischer Raspberry-/Witty-Test.
