@@ -1,0 +1,9 @@
+Version 1.7.0 – Build 20261202.1700.1
+- Align Windows, content, base installation and Witty Add-on at 1.7.0. Both embedded Add-on copies contain identical corrected Pi installers.
+- Preserve the user's GitHub Allsky archive dated 3 November 2026 (e9309b09). Scope pip calls to PyPI, avoiding the broken piwheels metadata endpoint. Apply the same installation-only policy to optional Witty GPS and WURB/WIRC packages without editing global pip.conf.
+- Check the actual Python interpreter and local web modules before starting the service during base installation, Add-on installation and updates. Detect missing standard libraries, package decryption and time-zone data. Fall back from a broken optional venv to validated system Python.
+- Validate port 8081 using a dedicated health response; bypass HTTP proxies for local checks and print service diagnostics. Remove the redundant base-install restart and use consistent startup deadlines. Restore interrupted camera previews after binding HTTP, avoiding a possible 40-second startup delay.
+- Include all local Python installer helpers on fresh Add-on installs, including the previously omitted allsky_gs_camera dependency used by Pi-side source preparation.
+- Base installer and Pi software manager validate Allsky Python imports, including astropy and IERS data, before reporting success.
+- Retain 1.6.7 script deletion and inventory fixes; preserve internal schedule/ACT/SKD files.
+Validation: 16 executable functional tests, including a real local HTTP startup, slow camera restoration, missing modules, invalid Python environment, proxy handling, original November installer and script management; Bash/Python/JavaScript syntax; Windows method/resource comparison and package/encryption checks. No full hardware installation or native Windows UI run.

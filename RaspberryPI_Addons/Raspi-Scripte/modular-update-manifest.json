@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "version": "1.6.6",
-  "contentVersion": "1.6.6",
-  "buildRevision": "20261122.1606.2",
+  "version": "1.7.0",
+  "contentVersion": "1.7.0",
+  "buildRevision": "20261202.1700.1",
   "moduleVersion": "",
   "moduleBuildRevision": "",
   "moduleSha256": "",
   "fullPackage": "Raspi-Scripte-Programm.zip",
-  "fullSha256": "ac31ff3f704d89fef0675dca3e75f3bc1e2ef28ead5af504e214d049a4628cb5",
+  "fullSha256": "653cc1804ce542cf8748c6d8300e4afbb91fda8cb01507d8e8601f2951333177",
   "contentPackage": "Raspi-Scripte-Modular-Content.zip",
-  "contentSha256": "65100da72ef88f8eb61d8760c466de35df8b54db752b793a6c246c5bde4dc485"
+  "contentSha256": "2474b20ae6b561e4023adbb1f06baeec57bcfc66ce391419be88af1bb1ddc5a3"
 }
